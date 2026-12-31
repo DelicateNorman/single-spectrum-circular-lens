@@ -1,0 +1,4 @@
+PASS mass, three roots, overlap, derivative bounds
+PASS aligned moment differences through degree 3
+off-axis third moment difference / (2 pi) = -4387169/16745349436683575099392
+PASS rejected 5 negative controls
